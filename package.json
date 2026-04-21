@@ -1,0 +1,13 @@
+{
+  "name": "max-off",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.2.21",
+  "bin": {
+    "max-off": "./bin/max-off.mjs"
+  },
+  "scripts": {
+    "test": "bun test"
+  }
+}
